@@ -433,18 +433,6 @@
       "last_seen": 1788258031,
       "last_notified": 1787679716
     },
-    "67c5d744c9d725a5626588f5fc0c6f5b7f445bd6049881b7e4e5921753ae962a": {
-      "title": "UNIVERSITY CLUB",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883674731/casaca-plumas-dk-fungi-s/883674742",
-      "source": "Falabella - Moda Mujer",
-      "seller": "FALABELLA",
-      "current_price": 69.9,
-      "reference_price": 249.9,
-      "discount": 72,
-      "first_seen": 1785492232,
-      "last_seen": 1785492232,
-      "last_notified": 1785492232
-    },
     "5db91638e896938387796ef35c65861b6d01960121fcd2b7d3db445da46d2ea9": {
       "title": "APOLOGY",
       "url": "https://www.falabella.com.pe/falabella-pe/product/883737371/zapatillas-urbanas-mujer-apology/883737381",
@@ -455,18 +443,6 @@
       "discount": 70,
       "first_seen": 1785492232,
       "last_seen": 1786226636,
-      "last_notified": 1785492232
-    },
-    "546670a466ca2060130ea2b1cc0784b40eb21dbb86419dcd2d572cbe924e9738": {
-      "title": "DIADORA",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883725275/zapatillas-urbanas-mujer-diadora/883725279",
-      "source": "Falabella - Zapatillas",
-      "seller": "FALABELLA",
-      "current_price": 62.97,
-      "reference_price": 209.9,
-      "discount": 70,
-      "first_seen": 1785492232,
-      "last_seen": 1785492232,
       "last_notified": 1785492232
     },
     "02a5a8e78cbce961752a402f4d9dbfd8a5f2bb82560ec6545414eb6ac4b22d0d": {
@@ -3598,7 +3574,7 @@
       "reference_price": 179.9,
       "discount": 70,
       "first_seen": 1794937506,
-      "last_seen": 1795337651,
+      "last_seen": 1795874814,
       "last_notified": 1794937506
     },
     "5631f4fb3bdbca98ea1e2461ddc12f98eb02577abe38e60bae59ef4c0d325b70": {
@@ -4223,6 +4199,30 @@
       "discount": 70,
       "first_seen": 1795842120,
       "last_seen": 1795842120,
+      "last_notified": null
+    },
+    "7c4de2ec4f56f300e97af1afb79efaf25157aa0f4d275daa44543bf78abd247c": {
+      "title": "DOO AUSTRALIA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883846149/poleron-algodon-f4swd460no/883846151",
+      "source": "Falabella - Moda Mujer",
+      "seller": "Falabella",
+      "current_price": 38.97,
+      "reference_price": 129.9,
+      "discount": 70,
+      "first_seen": 1795874814,
+      "last_seen": 1795874814,
+      "last_notified": null
+    },
+    "518d29d6ae2e96e8938e14700b9bddb7690462e0409a4fb0bca6915b0a55f2ac": {
+      "title": "SYBILLA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883907005/chaqueta-f5ccs550ka/883907017",
+      "source": "Falabella - Moda Mujer",
+      "seller": "Falabella",
+      "current_price": 44.97,
+      "reference_price": 149.9,
+      "discount": 70,
+      "first_seen": 1795874814,
+      "last_seen": 1795874814,
       "last_notified": null
     }
   }
