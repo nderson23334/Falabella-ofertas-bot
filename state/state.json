@@ -25,18 +25,6 @@
       "last_seen": 1787155159,
       "last_notified": 1784790215
     },
-    "6132b93f4b40f660228a496509dbf21a9f9912ade3e72f0765f8e570359c1fb7": {
-      "title": "MOUNTAIN GEAR",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883244721/mochila-deportiva-unisex-outdoor-71l-mountain-gear/883244724",
-      "source": "Falabella - Deportes",
-      "seller": "FALABELLA",
-      "current_price": 89.9,
-      "reference_price": 299.9,
-      "discount": 70,
-      "first_seen": 1784790215,
-      "last_seen": 1785515185,
-      "last_notified": 1784790215
-    },
     "ded8438f71e75523f00d8dd77bade6b3325d9fec2c14291988dc8180b6f03823": {
       "title": "DIADORA",
       "url": "https://www.falabella.com.pe/falabella-pe/product/883642631/zapatillas-urbanas-mujer-diadora/883642632",
@@ -132,18 +120,6 @@
       "first_seen": 1784994645,
       "last_seen": 1785599355,
       "last_notified": 1784994645
-    },
-    "57734c0644cca32b1ec96cd774d2517b8f04c85eeb26cfc7bfc55f6ab670f87d": {
-      "title": "STARTER",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883649897/zapatillas-urbanas-hombre-starter/883649902",
-      "source": "Falabella - Zapatillas",
-      "seller": "FALABELLA",
-      "current_price": 38.97,
-      "reference_price": 129.9,
-      "discount": 70,
-      "first_seen": 1785066997,
-      "last_seen": 1785515185,
-      "last_notified": 1785066997
     },
     "1db42573f72e9309b030b3f122ae3ea9b775fc64a1e6d8dd04e3afca71ec8647": {
       "title": "STARTER",
@@ -3574,7 +3550,7 @@
       "reference_price": 179.9,
       "discount": 70,
       "first_seen": 1794937506,
-      "last_seen": 1795874814,
+      "last_seen": 1795902196,
       "last_notified": 1794937506
     },
     "5631f4fb3bdbca98ea1e2461ddc12f98eb02577abe38e60bae59ef4c0d325b70": {
@@ -4150,7 +4126,7 @@
       "reference_price": 149.9,
       "discount": 70,
       "first_seen": 1795793336,
-      "last_seen": 1795842120,
+      "last_seen": 1795902196,
       "last_notified": null
     },
     "a973aab163e2d5fc04199169246e03a6c58ce2dd5d35319258f5ca137bb797d0": {
@@ -4223,6 +4199,30 @@
       "discount": 70,
       "first_seen": 1795874814,
       "last_seen": 1795874814,
+      "last_notified": null
+    },
+    "d9b07a3c914bfc6de3bb60e778f99216009673a4672af35e5a4c17cd5e12a1c2": {
+      "title": "DOO AUSTRALIA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883846149/poleron-algodon-f4swd460no/883846157",
+      "source": "Falabella - Moda Mujer",
+      "seller": "Falabella",
+      "current_price": 38.97,
+      "reference_price": 129.9,
+      "discount": 70,
+      "first_seen": 1795902196,
+      "last_seen": 1795902196,
+      "last_notified": null
+    },
+    "62bf5ce18fc636a204b149aa3fc24be635ca53f51339458ef509744bafedfa0d": {
+      "title": "DENIMLAB",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883850255/casaca-mujer-denimlab/883850265",
+      "source": "Falabella - Moda Mujer",
+      "seller": "Falabella",
+      "current_price": 59.97,
+      "reference_price": 199.9,
+      "discount": 70,
+      "first_seen": 1795902196,
+      "last_seen": 1795902196,
       "last_notified": null
     }
   }
