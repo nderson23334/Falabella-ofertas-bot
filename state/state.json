@@ -97,18 +97,6 @@
       "last_seen": 1785586753,
       "last_notified": 1784916553
     },
-    "1f7968aee8f4006fe1c1acb46eb8778ff52454cbf469e1adb82db689bbc01d5c": {
-      "title": "UNIVERSITY CLUB",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883674731/casaca-plumas-dk-fungi-s/883686802",
-      "source": "Falabella - Moda Mujer",
-      "seller": "FALABELLA",
-      "current_price": 69.9,
-      "reference_price": 249.9,
-      "discount": 72,
-      "first_seen": 1784980212,
-      "last_seen": 1785543244,
-      "last_notified": 1784980212
-    },
     "953ad9e1c3132714f389500520b4e86e907e12a7e44009ef1509ebe1d5619d19": {
       "title": "UNIVERSITY CLUB",
       "url": "https://www.falabella.com.pe/falabella-pe/product/883674731/casaca-plumas-dk-fungi-s/883674736",
@@ -3922,7 +3910,7 @@
       "reference_price": 179.9,
       "discount": 70,
       "first_seen": 1795297621,
-      "last_seen": 1795793336,
+      "last_seen": 1795920060,
       "last_notified": 1795297621
     },
     "267c9b587d8a08ef5d910ff5b02861a28cb90635e59db3084f2ea534d776026e": {
@@ -4186,7 +4174,7 @@
       "reference_price": 129.9,
       "discount": 70,
       "first_seen": 1795874814,
-      "last_seen": 1795874814,
+      "last_seen": 1795920060,
       "last_notified": null
     },
     "518d29d6ae2e96e8938e14700b9bddb7690462e0409a4fb0bca6915b0a55f2ac": {
@@ -4223,6 +4211,42 @@
       "discount": 70,
       "first_seen": 1795902196,
       "last_seen": 1795902196,
+      "last_notified": null
+    },
+    "51f810512e9478074000a9685ba5be0ab7f8ab7953667dd552c708c68319fd1c": {
+      "title": "SYBILLA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883907005/chaqueta-f5ccs550ka/883910389",
+      "source": "Falabella - Moda Mujer",
+      "seller": "Falabella",
+      "current_price": 44.97,
+      "reference_price": 149.9,
+      "discount": 70,
+      "first_seen": 1795920060,
+      "last_seen": 1795920060,
+      "last_notified": null
+    },
+    "2fb93d78aa3c3221bd86461ff9db9a3d7134bfd2e1635d17a3de639d7cdbae54": {
+      "title": "SYBILLA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883852744/chaqueta-pu-cyber/883852748",
+      "source": "Falabella - Moda Mujer",
+      "seller": "Falabella",
+      "current_price": 53.97,
+      "reference_price": 179.9,
+      "discount": 70,
+      "first_seen": 1795920060,
+      "last_seen": 1795920060,
+      "last_notified": null
+    },
+    "29ee4d6c95bac752318007e87edf49c1e4a60e2a5bcd057759a465065a2ba5b2": {
+      "title": "DENIMLAB",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883850255/casaca-mujer-denimlab/883850264",
+      "source": "Falabella - Moda Mujer",
+      "seller": "Falabella",
+      "current_price": 59.97,
+      "reference_price": 199.9,
+      "discount": 70,
+      "first_seen": 1795920060,
+      "last_seen": 1795920060,
       "last_notified": null
     }
   }
