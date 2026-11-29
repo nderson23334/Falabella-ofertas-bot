@@ -4174,7 +4174,7 @@
       "reference_price": 129.9,
       "discount": 70,
       "first_seen": 1795874814,
-      "last_seen": 1795920060,
+      "last_seen": 1795950161,
       "last_notified": null
     },
     "518d29d6ae2e96e8938e14700b9bddb7690462e0409a4fb0bca6915b0a55f2ac": {
@@ -4222,7 +4222,7 @@
       "reference_price": 149.9,
       "discount": 70,
       "first_seen": 1795920060,
-      "last_seen": 1795920060,
+      "last_seen": 1795950161,
       "last_notified": null
     },
     "2fb93d78aa3c3221bd86461ff9db9a3d7134bfd2e1635d17a3de639d7cdbae54": {
@@ -4246,7 +4246,19 @@
       "reference_price": 199.9,
       "discount": 70,
       "first_seen": 1795920060,
-      "last_seen": 1795920060,
+      "last_seen": 1795950161,
+      "last_notified": null
+    },
+    "7c22e6ad6ff4f0830ccf68ef00f6e60b78ef6fd454ca697a99ad7bb537268f28": {
+      "title": "SYBILLA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883852744/chaqueta-pu-cyber/883852749",
+      "source": "Falabella - Moda Mujer",
+      "seller": "Falabella",
+      "current_price": 53.97,
+      "reference_price": 179.9,
+      "discount": 70,
+      "first_seen": 1795950161,
+      "last_seen": 1795950161,
       "last_notified": null
     }
   }
