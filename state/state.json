@@ -3982,7 +3982,7 @@
       "reference_price": 129.9,
       "discount": 70,
       "first_seen": 1795705368,
-      "last_seen": 1795705368,
+      "last_seen": 1796035213,
       "last_notified": null
     },
     "d819524e72d92065960723aa548b7b09415363387c93b0a4631b2e12ed2da0a3": {
@@ -4066,7 +4066,7 @@
       "reference_price": 149.9,
       "discount": 70,
       "first_seen": 1795793336,
-      "last_seen": 1795902196,
+      "last_seen": 1796035213,
       "last_notified": null
     },
     "a973aab163e2d5fc04199169246e03a6c58ce2dd5d35319258f5ca137bb797d0": {
@@ -4186,7 +4186,7 @@
       "reference_price": 179.9,
       "discount": 70,
       "first_seen": 1795920060,
-      "last_seen": 1795920060,
+      "last_seen": 1796035213,
       "last_notified": null
     },
     "29ee4d6c95bac752318007e87edf49c1e4a60e2a5bcd057759a465065a2ba5b2": {
@@ -4222,7 +4222,19 @@
       "reference_price": 129.9,
       "discount": 70,
       "first_seen": 1796002269,
-      "last_seen": 1796002269,
+      "last_seen": 1796035213,
+      "last_notified": null
+    },
+    "ac2507e1a7c9b746532f024d9c040219b5991965e76edfc1896e81453bd9e3c9": {
+      "title": "SYBILLA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883853553/sweater-ml-m6sws690na/883853570",
+      "source": "Falabella - Moda Mujer",
+      "seller": "Falabella",
+      "current_price": 23.97,
+      "reference_price": 79.9,
+      "discount": 70,
+      "first_seen": 1796035213,
+      "last_seen": 1796035213,
       "last_notified": null
     }
   }
