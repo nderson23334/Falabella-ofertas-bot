@@ -37,18 +37,6 @@
       "last_seen": 1787140809,
       "last_notified": null
     },
-    "264fad866c2d0140bcf81975d8798e55eb266163edc067564b4741b16f98bba4": {
-      "title": "UNIVERSITY CLUB",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883674731/casaca-plumas-dk-fungi-s/883674740",
-      "source": "Falabella - Moda Mujer",
-      "seller": "FALABELLA",
-      "current_price": 69.9,
-      "reference_price": 249.9,
-      "discount": 72,
-      "first_seen": 1784826877,
-      "last_seen": 1785614659,
-      "last_notified": 1784826877
-    },
     "502869af162175602aef8d3402328f6697f1c0d7d818d3deaca9b9e47d6f0a0a": {
       "title": "DIADORA",
       "url": "https://www.falabella.com.pe/falabella-pe/product/883642631/zapatillas-urbanas-mujer-diadora/883642636",
@@ -4186,7 +4174,7 @@
       "reference_price": 149.9,
       "discount": 70,
       "first_seen": 1795920060,
-      "last_seen": 1795950161,
+      "last_seen": 1796002269,
       "last_notified": null
     },
     "2fb93d78aa3c3221bd86461ff9db9a3d7134bfd2e1635d17a3de639d7cdbae54": {
@@ -4210,7 +4198,7 @@
       "reference_price": 199.9,
       "discount": 70,
       "first_seen": 1795920060,
-      "last_seen": 1795979450,
+      "last_seen": 1796002269,
       "last_notified": null
     },
     "7c22e6ad6ff4f0830ccf68ef00f6e60b78ef6fd454ca697a99ad7bb537268f28": {
@@ -4222,7 +4210,19 @@
       "reference_price": 179.9,
       "discount": 70,
       "first_seen": 1795950161,
-      "last_seen": 1795950161,
+      "last_seen": 1796002269,
+      "last_notified": null
+    },
+    "77ebf69733570ba8a49cc9b51c4664990267b103900b88cc8537fe7014091aab": {
+      "title": "DOO AUSTRALIA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883846149/poleron-algodon-f4swd460no/883846155",
+      "source": "Falabella - Moda Mujer",
+      "seller": "Falabella",
+      "current_price": 38.97,
+      "reference_price": 129.9,
+      "discount": 70,
+      "first_seen": 1796002269,
+      "last_seen": 1796002269,
       "last_notified": null
     }
   }
