@@ -1,18 +1,6 @@
 {
   "version": 2,
   "items": {
-    "3c0454487f004c56c01b98709b0536e0ac45af01010ac011d3ea737b5a3ea009": {
-      "title": "STARTER",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883301481/zapatillas-urbanas-hombre-starter/883301482",
-      "source": "Falabella - Zapatillas",
-      "seller": "FALABELLA",
-      "current_price": 35.97,
-      "reference_price": 129.9,
-      "discount": 72,
-      "first_seen": 1784790215,
-      "last_seen": 1785796777,
-      "last_notified": 1784790215
-    },
     "971da88b3126e34b4fd85e720298ef9154ec58adb18295be9e7e9ccb550a42ff": {
       "title": "DIADORA",
       "url": "https://www.falabella.com.pe/falabella-pe/product/883642631/zapatillas-urbanas-mujer-diadora/883642637",
@@ -84,18 +72,6 @@
       "first_seen": 1785175381,
       "last_seen": 1787407278,
       "last_notified": 1785175381
-    },
-    "792626b04532988fde4ca78e92dc333a0b6cb4e4bed1c783d1ece9e7754862fb": {
-      "title": "STARTER",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883649897/zapatillas-urbanas-hombre-starter/883649899",
-      "source": "Falabella - Zapatillas",
-      "seller": "FALABELLA",
-      "current_price": 38.97,
-      "reference_price": 129.9,
-      "discount": 70,
-      "first_seen": 1785189279,
-      "last_seen": 1785796777,
-      "last_notified": 1785189279
     },
     "630ee1c5647fbdaefc003e77f45a081f68d96f355355e6f83b8d38339847c05b": {
       "title": "DIADORA",
@@ -492,18 +468,6 @@
       "first_seen": 1785627379,
       "last_seen": 1785877162,
       "last_notified": 1785627379
-    },
-    "222d447af2309439caf398ada2adc11de868feb3402c070ecc82335ae3d08d10": {
-      "title": "DIADORA",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883642631/zapatillas-urbanas-mujer-diadora/883642635",
-      "source": "Falabella - Zapatillas",
-      "seller": "FALABELLA",
-      "current_price": 68.97,
-      "reference_price": 229.9,
-      "discount": 70,
-      "first_seen": 1785714040,
-      "last_seen": 1785760799,
-      "last_notified": 1785714040
     },
     "476077eaeac5d6edbcb20b57859bc6e29b86b17bc68c80a3874e4ba48dba12e0": {
       "title": "DIADORA",
