@@ -385,18 +385,6 @@
       "last_seen": 1786550978,
       "last_notified": 1785831017
     },
-    "96d0d02c6066882d3f4ac1bfa5af75a82b89801c005c02ea479ef5c8cfe0ed23": {
-      "title": "APOLOGY",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883737371/zapatillas-urbanas-mujer-apology/883737380",
-      "source": "Falabella - Zapatillas",
-      "seller": "FALABELLA",
-      "current_price": 59.97,
-      "reference_price": 199.9,
-      "discount": 70,
-      "first_seen": 1785969306,
-      "last_seen": 1786399458,
-      "last_notified": 1785969306
-    },
     "6e665119c497ca26cfae082e9ae5bd773ce3d2632e6da1958526d03b451f16b3": {
       "title": "DIADORA",
       "url": "https://www.falabella.com.pe/falabella-pe/product/883725275/zapatillas-urbanas-mujer-diadora/883725281",
@@ -4115,6 +4103,18 @@
       "discount": 70,
       "first_seen": 1796563084,
       "last_seen": 1796563084,
+      "last_notified": null
+    },
+    "f0bfdef1d73076addcc2e32455653781d75f2813a5c694eb14e5856487f6aee7": {
+      "title": "DOO AUSTRALIA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883846149/poleron-algodon-f4swd460no/883846159",
+      "source": "Falabella - Moda Mujer",
+      "seller": "Falabella",
+      "current_price": 38.97,
+      "reference_price": 129.9,
+      "discount": 70,
+      "first_seen": 1796775757,
+      "last_seen": 1796775757,
       "last_notified": null
     }
   }
