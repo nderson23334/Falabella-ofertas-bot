@@ -109,18 +109,6 @@
       "last_seen": 1787389867,
       "last_notified": 1785271377
     },
-    "c77d95d580cfd8d91f59cc6876d94c7608146f48cffacb5990dbd27cb98042fe": {
-      "title": "CONIGLIO",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883644252/zapatillas-urbanas-nino-coniglio/883644263",
-      "source": "Falabella - Zapatillas",
-      "seller": "Falabella",
-      "current_price": 38.97,
-      "reference_price": 129.9,
-      "discount": 70,
-      "first_seen": 1785283792,
-      "last_seen": 1786816412,
-      "last_notified": 1785283792
-    },
     "15d29addf55f09fdc945eba9617ff205db856f968f3601f1fc2fdf02793dee34": {
       "title": "SYBILLA",
       "url": "https://www.falabella.com.pe/falabella-pe/product/881103757/jean-slouchy-tiro-alto-mujer-sybilla/881103768",
@@ -3995,6 +3983,18 @@
       "discount": 70,
       "first_seen": 1796775757,
       "last_seen": 1796775757,
+      "last_notified": null
+    },
+    "21114489cf94e80fbeff4cb89b1e9af7f8532a0891478bf5e128d461a0359143": {
+      "title": "VRP BY VIVIANA RIVAS PLATA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/21317522/pantalon-skinny-tiro-alto-mujer-vrp-by-viviana-rivas-plata/21317530",
+      "source": "Falabella - Ofertas generales",
+      "seller": "Falabella",
+      "current_price": 50.97,
+      "reference_price": 169.9,
+      "discount": 70,
+      "first_seen": 1797202015,
+      "last_seen": 1797202015,
       "last_notified": null
     }
   }
