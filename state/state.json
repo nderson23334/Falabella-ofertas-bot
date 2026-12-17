@@ -1,18 +1,6 @@
 {
   "version": 2,
   "items": {
-    "954e220a83254897e764e41fa687d9be4e1472c8d64a9cbfcc827dd9285b3a7e": {
-      "title": "DIADORA",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883642631/zapatillas-urbanas-mujer-diadora/883642634",
-      "source": "Falabella - Zapatillas",
-      "seller": "Falabella",
-      "current_price": 68.97,
-      "reference_price": 229.9,
-      "discount": 70,
-      "first_seen": 1784850329,
-      "last_seen": 1787166924,
-      "last_notified": 1784850329
-    },
     "1278a446ec177756d857adbe039a6f84ead3459de670753110b63c1d4284e513": {
       "title": "DIADORA",
       "url": "https://www.falabella.com.pe/falabella-pe/product/883642448/zapatillas-urbanas-mujer-diadora/883642453",
@@ -48,18 +36,6 @@
       "first_seen": 1785189279,
       "last_seen": 1787783019,
       "last_notified": 1785189279
-    },
-    "322b1def281b3a2f1884d725c49e5461ec80062d072c27614972a372aa929a5b": {
-      "title": "CONIGLIO",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883644252/zapatillas-urbanas-nino-coniglio/883644264",
-      "source": "Falabella - Zapatillas",
-      "seller": "Falabella",
-      "current_price": 38.97,
-      "reference_price": 129.9,
-      "discount": 70,
-      "first_seen": 1785254245,
-      "last_seen": 1787166924,
-      "last_notified": 1785254245
     },
     "36b5f029fa9a9b27345c7fb259864f159bc392abf5a3f63e635672ec1e451494": {
       "title": "CONIGLIO",
