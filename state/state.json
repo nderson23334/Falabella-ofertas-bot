@@ -25,18 +25,6 @@
       "last_seen": 1787783019,
       "last_notified": 1785189279
     },
-    "15d29addf55f09fdc945eba9617ff205db856f968f3601f1fc2fdf02793dee34": {
-      "title": "SYBILLA",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/881103757/jean-slouchy-tiro-alto-mujer-sybilla/881103768",
-      "source": "Falabella - Moda Mujer",
-      "seller": "Falabella",
-      "current_price": 16.9,
-      "reference_price": 89.9,
-      "discount": 81,
-      "first_seen": 1785341206,
-      "last_seen": 1787753470,
-      "last_notified": 1787676867
-    },
     "3d80fa8e1ccd19b99b116dd110d1e68bffe047f4f68a7c30a0a79a2ea2c1fbcd": {
       "title": "SYBILLA",
       "url": "https://www.falabella.com.pe/falabella-pe/product/881103757/jean-slouchy-tiro-alto-mujer-sybilla/881103772",
@@ -120,18 +108,6 @@
       "first_seen": 1785574674,
       "last_seen": 1793104991,
       "last_notified": 1785574674
-    },
-    "9710ffee912b266e88b9a34c9c1a8ae3617bdbed875f280d7055bfb07d5ecdba": {
-      "title": "DIADORA",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883642448/zapatillas-urbanas-mujer-diadora/883642451",
-      "source": "Falabella - Zapatillas",
-      "seller": "Falabella",
-      "current_price": 68.97,
-      "reference_price": 229.9,
-      "discount": 70,
-      "first_seen": 1785614659,
-      "last_seen": 1787749941,
-      "last_notified": 1785614659
     },
     "be67c3329d76614754d338c650779b900bb20849aab15f0f105fd7931adc7a60": {
       "title": "ELEVEN",
@@ -3695,6 +3671,18 @@
       "discount": 70,
       "first_seen": 1797202015,
       "last_seen": 1797243459,
+      "last_notified": null
+    },
+    "8bbe867cf173d8cc8346af1dbe98a0572cad0c4a65b0ee89641d12749622e1a0": {
+      "title": "DIADORA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/882067326/buzo-jogger-deportivo-hombre-diadora/882067337",
+      "source": "Falabella - Deportes",
+      "seller": "Falabella",
+      "current_price": 29.9,
+      "reference_price": 99.9,
+      "discount": 70,
+      "first_seen": 1798133053,
+      "last_seen": 1798133053,
       "last_notified": null
     }
   }
