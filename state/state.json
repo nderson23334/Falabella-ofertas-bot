@@ -1,18 +1,6 @@
 {
   "version": 2,
   "items": {
-    "1278a446ec177756d857adbe039a6f84ead3459de670753110b63c1d4284e513": {
-      "title": "DIADORA",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883642448/zapatillas-urbanas-mujer-diadora/883642453",
-      "source": "Falabella - Zapatillas",
-      "seller": "Falabella",
-      "current_price": 68.97,
-      "reference_price": 229.9,
-      "discount": 70,
-      "first_seen": 1785153771,
-      "last_seen": 1787801188,
-      "last_notified": 1785153771
-    },
     "3d80fa8e1ccd19b99b116dd110d1e68bffe047f4f68a7c30a0a79a2ea2c1fbcd": {
       "title": "SYBILLA",
       "url": "https://www.falabella.com.pe/falabella-pe/product/881103757/jean-slouchy-tiro-alto-mujer-sybilla/881103772",
@@ -3682,7 +3670,7 @@
       "reference_price": 99.9,
       "discount": 70,
       "first_seen": 1798150002,
-      "last_seen": 1798165826,
+      "last_seen": 1798191241,
       "last_notified": null
     }
   }
