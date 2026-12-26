@@ -13,18 +13,6 @@
       "last_seen": 1788783709,
       "last_notified": 1787651326
     },
-    "216e793698b3b4adcc8b1a46af5f7fb023eb92c5321937d375548029fed5fac9": {
-      "title": "SYBILLA",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/881103757/jean-slouchy-tiro-alto-mujer-sybilla/881103769",
-      "source": "Falabella - Moda Mujer",
-      "seller": "Falabella",
-      "current_price": 16.9,
-      "reference_price": 89.9,
-      "discount": 81,
-      "first_seen": 1785455225,
-      "last_seen": 1787915836,
-      "last_notified": 1787681759
-    },
     "919726f5b6cf0a5464b3a511d7deba82fd2ca35cd0454580d939caafb4706db7": {
       "title": "SYBILLA",
       "url": "https://www.falabella.com.pe/falabella-pe/product/881103757/jean-slouchy-tiro-alto-mujer-sybilla/881103759",
@@ -3683,6 +3671,18 @@
       "discount": 70,
       "first_seen": 1798275218,
       "last_seen": 1798275218,
+      "last_notified": null
+    },
+    "5282e29e13541ea0c0b843eb0cdb23d7b11ec18f85e7ef299a43e6b2ed8a1b4b": {
+      "title": "DIADORA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/882067326/buzo-jogger-deportivo-hombre-diadora/882067330",
+      "source": "Falabella - Deportes",
+      "seller": "Falabella",
+      "current_price": 29.9,
+      "reference_price": 99.9,
+      "discount": 70,
+      "first_seen": 1798299622,
+      "last_seen": 1798299622,
       "last_notified": null
     }
   }
