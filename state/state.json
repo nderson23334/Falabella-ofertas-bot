@@ -2502,11 +2502,11 @@
       "url": "https://www.falabella.com.pe/falabella-pe/product/18358466/aspiradora-vertical-stk14-1450w-2-en-1-sin-bolsa-con-filtro-hepa/18358466",
       "source": "Falabella - Electrohogar",
       "seller": "Falabella",
-      "current_price": 89.0,
+      "current_price": 79.0,
       "reference_price": 309.0,
-      "discount": 71,
+      "discount": 74,
       "first_seen": 1794204819,
-      "last_seen": 1794204819,
+      "last_seen": 1798537788,
       "last_notified": 1794204819
     },
     "aa7cdf25bac9318075a41781ac3cce747c6ba0abfba2560393b1c6610c118c80": {
@@ -3695,6 +3695,18 @@
       "discount": 70,
       "first_seen": 1798419537,
       "last_seen": 1798444785,
+      "last_notified": null
+    },
+    "726e98f649f4e6efcc47727a93fc59883cfbd229c7dd36ebce5dd1dd0ae82fb4": {
+      "title": "DIADORA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/882067326/buzo-jogger-deportivo-hombre-diadora/882067339",
+      "source": "Falabella - Deportes",
+      "seller": "Falabella",
+      "current_price": 29.9,
+      "reference_price": 99.9,
+      "discount": 70,
+      "first_seen": 1798537788,
+      "last_seen": 1798537788,
       "last_notified": null
     }
   }
