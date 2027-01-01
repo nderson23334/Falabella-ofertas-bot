@@ -145,18 +145,6 @@
       "last_seen": 1788502551,
       "last_notified": 1788435962
     },
-    "f5fd36b339e01054106fc58db9065ea5b423d2efc4f3ec33eb0959a6bed362cd": {
-      "title": "LA MARTINA",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/883568118/chaqueta-de-cuero-mujer-la-martina/883568120",
-      "source": "Falabella - Moda Mujer",
-      "seller": "Falabella",
-      "current_price": 229.9,
-      "reference_price": 799.9,
-      "discount": 71,
-      "first_seen": 1788435962,
-      "last_seen": 1788448561,
-      "last_notified": 1788435962
-    },
     "504d45919e9db52d990971d710a0c596dabc7640f00c044ca63441cf1bf6205c": {
       "title": "DIADORA",
       "url": "https://www.falabella.com.pe/falabella-pe/product/883548907/zapatillas-urbanas-mujer-diadora/883548911",
@@ -3707,6 +3695,18 @@
       "discount": 70,
       "first_seen": 1798751224,
       "last_seen": 1798768463,
+      "last_notified": null
+    },
+    "148072284ebd9e5fb50dd641ac05e7802c8e6203a066fdb32cb52b88c5b83071": {
+      "title": "DIADORA",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/882067326/buzo-jogger-deportivo-hombre-diadora/882067346",
+      "source": "Falabella - Deportes",
+      "seller": "Falabella",
+      "current_price": 29.9,
+      "reference_price": 99.9,
+      "discount": 70,
+      "first_seen": 1798825618,
+      "last_seen": 1798825618,
       "last_notified": null
     }
   }
